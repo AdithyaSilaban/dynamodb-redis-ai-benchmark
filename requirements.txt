@@ -1,0 +1,5 @@
+﻿redis==8.2.0
+boto3==1.44.22
+numpy>=2.0.0
+pandas>=2.2.0
+matplotlib>=3.9.0

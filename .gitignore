@@ -1,0 +1,8 @@
+﻿dynamodb_data/
+*.db
+*.db-journal
+data/
+*.jsonl
+*.parquet
+__pycache__/
+.venv/

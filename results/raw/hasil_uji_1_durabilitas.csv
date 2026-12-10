@@ -1,0 +1,4 @@
+Konfigurasi Database,Mean Write (ms),P95 Write (ms),Throughput (ops/s),Data Ditulis,Data Selamat,Durabilitas (%)
+Redis Default (RAM / No-AOF),0.2827,0.4121,3537.32,1000,0,0.0
+Redis Durable (AOF fsync=always),7.3225,10.9448,136.57,1000,1000,100.0
+Amazon DynamoDB Local (Disk),65.7315,74.5906,15.21,1000,1000,100.0

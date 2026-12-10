@@ -1,0 +1,5 @@
+Metode Pencarian,Mean Query (ms),P95 Query (ms),Throughput (qps),Item Dipindai,Hasil Cocok
+DynamoDB Scan (Full Table),72.5798,79.314,13.78,3000,227
+DynamoDB Query (GSI),60.1309,80.1877,16.63,227,227
+Redis SCAN + HGETALL (No Index),862.1742,964.268,1.16,3000,227
+Redis Manual ZSET Index,5.175,6.0312,193.24,227,227
