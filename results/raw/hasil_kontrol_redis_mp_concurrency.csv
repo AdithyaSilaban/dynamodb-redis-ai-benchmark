@@ -1,0 +1,4 @@
+Mode,Concurrent_Workers,Total_Ops,Mean_Latency_ms,P95_ms,P99_ms,Aggregate_Throughput_ops,Littles_Law_Expected_ops
+Multiprocessing (10 procs),10,400,0.9988,1.0803,10.1465,204.06,10012.2
+Multiprocessing (10 procs),25,1000,1.7906,3.5551,21.6178,424.04,13962.08
+Multiprocessing (10 procs),50,2000,3.1226,11.2143,41.7555,724.59,16012.5
